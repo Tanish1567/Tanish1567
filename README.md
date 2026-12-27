@@ -60,12 +60,4 @@ Click a card to see the project.
 ![Git](https://img.shields.io/badge/Git-12372F?style=for-the-badge&logo=git&logoColor=F6EFDF)
 ![GitHub](https://img.shields.io/badge/GitHub-12372F?style=for-the-badge&logo=github&logoColor=F6EFDF)
 
-## 2027 goals
-
-- [x] Join Winter of Code 2027
-- [x] Open a pull request to an open-source project
-- [ ] Get a pull request merged
-- [ ] Fix a bug in a Python project
-- [ ] Launch a project that people can use online
-
 <p align="center"><b>Thanks for visiting! Say hello on <a href="https://www.linkedin.com/in/tanish-pawar-4b5453374">LinkedIn</a>.</b></p>
