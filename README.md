@@ -11,7 +11,7 @@ Hi, I'm Tanish. I build projects that use **Python, APIs and machine learning** 
 
 - 🎓 Student at **YCCE Nagpur** and **IIT Madras**
 - 🌱 Contributor in **Winter of Code 2027** by Elite Coders
-- 🛰️ Interested in **AI, data and space technology**
+- 🛰️ Interested in **AI & Data Science**
 - 🤝 Open to working together on open-source projects
 
 ## Projects
