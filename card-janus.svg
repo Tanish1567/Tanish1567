@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 210" role="img" aria-label="Janus P2P: Satellites that agree with each other how to avoid collisions">
+<rect width="480" height="210" rx="16" fill="#12372F"/>
+<g transform="translate(404 62)" fill="none" stroke="#F6EFDF" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M-28 16L0 -24L28 16Z"/><g fill="#12372F"><circle cx="-28" cy="16" r="10"/><circle cx="0" cy="-24" r="10"/><circle cx="28" cy="16" r="10"/></g><circle r="6" fill="#FF8A4C" stroke="none"><animateMotion dur="4s" repeatCount="indefinite" path="M-28 16L0 -24L28 16Z"/></circle></g>
+<text x="28" y="60" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="29" font-weight="700" fill="#F6EFDF">Janus P2P</text>
+<text x="28" y="107" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="19" fill="#F6EFDF">Satellites that agree with each</text>
+<text x="28" y="134" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="19" fill="#F6EFDF">other how to avoid collisions</text>
+<text x="28" y="182" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="17" font-weight="600" fill="#FF8A4C">Python · FastAPI · PyTorch</text>
+</svg>

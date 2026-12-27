@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 210" role="img" aria-label="Quantum Wall: Interactive demo that explains post-quantum encryption">
+<rect width="480" height="210" rx="16" fill="#12372F"/>
+<g transform="translate(404 62)" fill="none" stroke="#F6EFDF" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M0 -36L30 -24V2C30 20 16 32 0 38C-16 32 -30 20 -30 2V-24Z"/><circle cy="-4" r="8" stroke="#FF8A4C"/><path d="M0 4V16" stroke="#FF8A4C"/></g>
+<text x="28" y="60" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="29" font-weight="700" fill="#F6EFDF">Quantum Wall</text>
+<text x="28" y="107" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="19" fill="#F6EFDF">Interactive demo that explains</text>
+<text x="28" y="134" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="19" fill="#F6EFDF">post-quantum encryption</text>
+<text x="28" y="182" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="17" font-weight="600" fill="#FF8A4C">React · TypeScript · Tailwind</text>
+</svg>
