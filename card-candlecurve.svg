@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 210" role="img" aria-label="CandleCurve: Stock charts, candle patterns and a trend line from a model">
+<rect width="480" height="210" rx="16" fill="#12372F"/>
+<g transform="translate(404 62)" fill="none" stroke="#F6EFDF" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M-26 -6V34M0 -26V22M26 -36V10"/><g fill="#12372F"><rect x="-34" y="4" width="16" height="20" rx="2"/><rect x="-8" y="-14" width="16" height="24" rx="2" fill="#FF8A4C" stroke="#FF8A4C"/><rect x="18" y="-26" width="16" height="22" rx="2"/></g></g>
+<text x="28" y="60" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="29" font-weight="700" fill="#F6EFDF">CandleCurve</text>
+<text x="28" y="107" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="19" fill="#F6EFDF">Stock charts, candle patterns</text>
+<text x="28" y="134" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="19" fill="#F6EFDF">and a trend line from a model</text>
+<text x="28" y="182" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="17" font-weight="600" fill="#FF8A4C">Python · Flask · scikit-learn</text>
+</svg>

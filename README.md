@@ -1,4 +1,4 @@
-<img src="./banner.svg" alt="Tanish Pawar. Python, FastAPI and machine learning. Winter of Code 2027 contributor" width="100%">
+<img src="./banner.svg" alt="Tanish Pawar. AI and Data Science student. Winter of Code 2027 contributor" width="100%">
 
 <p align="center">
   <a href="https://www.linkedin.com/in/tanish-pawar-4b5453374"><img src="https://img.shields.io/badge/LinkedIn-Connect_with_me-FF8A4C?style=for-the-badge&labelColor=12372F" alt="Connect with me on LinkedIn"></a>
@@ -7,17 +7,21 @@
 
 ## About me
 
-Hi, I'm Tanish. I build projects that use **Python, APIs and machine learning** to work on practical problems, from satellite safety to city transport.
+Hi, I'm Tanish, an **Artificial Intelligence and Data Science** student. I use **Python, APIs and machine learning** to work on practical problems, from power grids to satellite safety.
 
-- 🎓 Student at **YCCE Nagpur** and **IIT Madras**
+- 🎓 AI and Data Science student at **YCCE Nagpur** and **IIT Madras**
 - 🌱 Contributor in **Winter of Code 2027** by Elite Coders
-- 🛰️ Interested in **AI & Data Science**
+- ⚡ Latest project: **GridMind**, AI agents for a power grid
 - 🤝 Open to working together on open-source projects
 
 ## Projects
 
 Click a card to see the project.
 
+<p align="center">
+  <a href="https://github.com/Tanish1567/GridMind"><img src="./card-gridmind.svg" width="48%" alt="GridMind: AI agents that repair a power grid so less energy is lost as heat"></a>
+  <img src="./card-candlecurve.svg" width="48%" alt="CandleCurve: stock charts with candlestick patterns and a trend line from a model">
+</p>
 <p align="center">
   <a href="https://github.com/Tanish1567/Janus-p2p"><img src="./card-janus.svg" width="48%" alt="Janus P2P: satellites that agree with each other how to avoid collisions"></a>
   <a href="https://github.com/Tanish1567/OrbitalGuardian-"><img src="./card-orbit.svg" width="48%" alt="OrbitGuardian AI: predicts close approaches between satellites and space debris"></a>
@@ -26,10 +30,17 @@ Click a card to see the project.
   <a href="https://github.com/Tanish1567/routevise-v2"><img src="./card-routewise.svg" width="48%" alt="RouteWise: forecasts bus demand and plans routes and schedules"></a>
   <a href="https://github.com/Tanish1567/Quantum-Wall"><img src="./card-quantum.svg" width="48%" alt="Quantum Wall: interactive demo that explains post-quantum encryption"></a>
 </p>
+
+## Open source
+
 <p align="center">
-  <a href="https://github.com/Tanish1567/LokSamadhan-Dashboard"><img src="./card-loksamadhan.svg" width="48%" alt="LokSamadhan: student demo that sends public complaints to the right department"></a>
-  <a href="https://github.com/MemoriLabs/Memori/pull/678"><img src="./card-memori.svg" width="48%" alt="Memori: my open-source pull request, number 678"></a>
+  <a href="https://github.com/MemoriLabs/Memori/pulls?q=is%3Apr+author%3ATanish1567"><img src="./card-memori.svg" width="48%" alt="Memori: open-source memory layer for AI agents, two pull requests"></a>
 </p>
+
+| Pull request (in review) | What it does |
+|---|---|
+| [Memori #686](https://github.com/MemoriLabs/Memori/pull/686) | Fixes an error on Windows when `HOME` is not set, and adds a test |
+| [Memori #678](https://github.com/MemoriLabs/Memori/pull/678) | Corrects the setup steps and connection string in the OceanBase example |
 
 ## Tech stack
 
@@ -43,6 +54,7 @@ Click a card to see the project.
 **Backend and data**
 
 ![FastAPI](https://img.shields.io/badge/FastAPI-12372F?style=for-the-badge&logo=fastapi&logoColor=F6EFDF)
+![Flask](https://img.shields.io/badge/Flask-12372F?style=for-the-badge&logo=flask&logoColor=F6EFDF)
 ![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-12372F?style=for-the-badge&logo=sqlalchemy&logoColor=F6EFDF)
 ![SQLite](https://img.shields.io/badge/SQLite-12372F?style=for-the-badge&logo=sqlite&logoColor=F6EFDF)
 ![pandas](https://img.shields.io/badge/pandas-12372F?style=for-the-badge&logo=pandas&logoColor=F6EFDF)
@@ -50,12 +62,14 @@ Click a card to see the project.
 **Machine learning**
 
 ![PyTorch](https://img.shields.io/badge/PyTorch-12372F?style=for-the-badge&logo=pytorch&logoColor=F6EFDF)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-12372F?style=for-the-badge&logo=scikitlearn&logoColor=F6EFDF)
 ![XGBoost](https://img.shields.io/badge/XGBoost-12372F?style=for-the-badge)
 ![NumPy](https://img.shields.io/badge/NumPy-12372F?style=for-the-badge&logo=numpy&logoColor=F6EFDF)
 
 **Frontend and tools**
 
 ![React](https://img.shields.io/badge/React-12372F?style=for-the-badge&logo=react&logoColor=F6EFDF)
+![Three.js](https://img.shields.io/badge/Three.js-12372F?style=for-the-badge&logo=threedotjs&logoColor=F6EFDF)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-12372F?style=for-the-badge&logo=tailwindcss&logoColor=F6EFDF)
 ![Git](https://img.shields.io/badge/Git-12372F?style=for-the-badge&logo=git&logoColor=F6EFDF)
 ![GitHub](https://img.shields.io/badge/GitHub-12372F?style=for-the-badge&logo=github&logoColor=F6EFDF)
