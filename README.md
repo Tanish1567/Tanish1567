@@ -4,6 +4,9 @@
   <a href="https://www.linkedin.com/in/tanish-pawar-4b5453374"><img src="https://img.shields.io/badge/LinkedIn-Connect_with_me-FF8A4C?style=for-the-badge&labelColor=12372F" alt="Connect with me on LinkedIn"></a>
   <a href="https://github.com/Tanish1567?tab=repositories"><img src="https://img.shields.io/badge/GitHub-See_all_projects-FF8A4C?style=for-the-badge&logo=github&logoColor=F6EFDF&labelColor=12372F" alt="See all my projects on GitHub"></a>
 </p>
+<p align="center">
+  <a href="https://www.linkedin.com/in/tanish-pawar-4b5453374"><img src="https://img.shields.io/badge/Open_to_work-Data_Science_and_Data_Analyst_internships-2EA44F?style=for-the-badge&labelColor=12372F" alt="Open to work: Data Science and Data Analyst internships"></a>
+</p>
 
 ## About me
 
@@ -13,6 +16,15 @@ Hi, I'm Tanish, an **Artificial Intelligence and Data Science** student. I use *
 - 🌱 Contributor in **Winter of Code 2027** by Elite Coders
 - ⚡ Latest project: **GridMind**, AI agents for a power grid
 - 🤝 Open to working together on open-source projects
+
+## Open to internships
+
+I'm looking for a **remote internship** as a:
+
+- 📈 **Data Scientist**
+- 📊 **Data Analyst**
+
+If you have a role for me, please message me on [LinkedIn](https://www.linkedin.com/in/tanish-pawar-4b5453374).
 
 ## Projects
 
@@ -30,6 +42,17 @@ Click a card to see the project.
   <a href="https://github.com/Tanish1567/routevise-v2"><img src="./card-routewise.svg" width="48%" alt="RouteWise: forecasts bus demand and plans routes and schedules"></a>
   <a href="https://github.com/Tanish1567/Quantum-Wall"><img src="./card-quantum.svg" width="48%" alt="Quantum Wall: interactive demo that explains post-quantum encryption"></a>
 </p>
+
+**Project links**
+
+| Project | Link |
+|---|---|
+| GridMind | [github.com/Tanish1567/GridMind](https://github.com/Tanish1567/GridMind) |
+| Janus P2P | [github.com/Tanish1567/Janus-p2p](https://github.com/Tanish1567/Janus-p2p) |
+| OrbitGuardian AI | [github.com/Tanish1567/OrbitalGuardian-](https://github.com/Tanish1567/OrbitalGuardian-) |
+| RouteWise | [github.com/Tanish1567/routevise-v2](https://github.com/Tanish1567/routevise-v2) |
+| Quantum Wall | [github.com/Tanish1567/Quantum-Wall](https://github.com/Tanish1567/Quantum-Wall) |
+| CandleCurve | Code coming soon |
 
 ## Open source
 
@@ -73,5 +96,13 @@ Click a card to see the project.
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-12372F?style=for-the-badge&logo=tailwindcss&logoColor=F6EFDF)
 ![Git](https://img.shields.io/badge/Git-12372F?style=for-the-badge&logo=git&logoColor=F6EFDF)
 ![GitHub](https://img.shields.io/badge/GitHub-12372F?style=for-the-badge&logo=github&logoColor=F6EFDF)
+
+## Fun facts
+
+- 🎧 I love listening to music, and it's always on when I code
+- 🌙 I do my best coding late at night
+- 📊 I love turning data into charts and dashboards
+- 💡 I like building projects from my own ideas, from satellites to bus routes
+- 🐛 I enjoy finding and fixing bugs, and my latest one only appeared on Windows
 
 <p align="center"><b>Thanks for visiting! Say hello on <a href="https://www.linkedin.com/in/tanish-pawar-4b5453374">LinkedIn</a>.</b></p>
